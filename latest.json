@@ -1,12 +1,12 @@
 {
- "versionCode": 74,
- "versionName": "5.4.0",
- "size": 10640273,
- "sha256": "8021399fdec020ad9f2b5761a9894a999c5059e8069a7970c1c5cd55b69a547c",
- "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.4.0.apk",
+ "versionCode": 75,
+ "versionName": "5.5.0",
+ "size": 10640949,
+ "sha256": "ebfaccb69b296dfffb957eb0687eab9b8fac95174a65cc87c2a7a3f5a007e5cb",
+ "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.5.0.apk",
  "notes": [
-  "Vidara works with your private DNS on",
-  "Copy error details on failed cards",
-  "Updates from inside WHALE"
+  "Browser: back and forward moved to the top, shown only when you can use them",
+  "Browser: close on the right, pull down to reload",
+  "Browser: no bottom bar, so pages get more room"
  ]
 }
