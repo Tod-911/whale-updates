@@ -1,12 +1,15 @@
 {
- "versionCode": 75,
- "versionName": "5.5.0",
- "size": 10640949,
- "sha256": "ebfaccb69b296dfffb957eb0687eab9b8fac95174a65cc87c2a7a3f5a007e5cb",
- "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.5.0.apk",
- "notes": [
-  "Browser: back and forward moved to the top, shown only when you can use them",
-  "Browser: close on the right, pull down to reload",
-  "Browser: no bottom bar, so pages get more room"
- ]
+  "versionCode": 76,
+  "versionName": "5.5.5",
+  "size": 10654917,
+  "sha256": "9a63a7e891feeeee4fbacc575250e7fe50cbbd895ef5be98cdf6253b94332179",
+  "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.5.5.apk",
+  "notes": [
+    "Updates: choose how often WHALE looks for a new version, and a Check now button",
+    "Bulk: with 2 or more links, choose the usual folder or a new folder by name",
+    "Menu: one Downloads row holds Downloads at once, Parts and Chunks",
+    "Browser: a site's own full screen works, and turns sideways for wide videos",
+    "Browser: a thin loading line, and blocked ad boxes close up",
+    "Switches look clean everywhere; NEW tags go away once you open them"
+  ]
 }
