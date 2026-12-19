@@ -1,15 +1,14 @@
 {
-  "versionCode": 76,
-  "versionName": "5.5.5",
-  "size": 10654917,
-  "sha256": "9a63a7e891feeeee4fbacc575250e7fe50cbbd895ef5be98cdf6253b94332179",
-  "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.5.5.apk",
+  "versionCode": 77,
+  "versionName": "5.6.0",
+  "size": 10696706,
+  "sha256": "54db53205b0882cb4594e7df3a769a65ed909eacb04253ec2712aebdaef641eb",
+  "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.6.0.apk",
   "notes": [
-    "Updates: choose how often WHALE looks for a new version, and a Check now button",
-    "Bulk: with 2 or more links, choose the usual folder or a new folder by name",
-    "Menu: one Downloads row holds Downloads at once, Parts and Chunks",
-    "Browser: a site's own full screen works, and turns sideways for wide videos",
-    "Browser: a thin loading line, and blocked ad boxes close up",
-    "Switches look clean everywhere; NEW tags go away once you open them"
+    "Downloads: When to download (Wi-Fi only, night queue, pause on low battery)",
+    "Library: Private folder with fingerprint or PIN",
+    "Library: watched bar, and \"Continue at\" for videos you stopped",
+    "Quick Settings tile and a home-screen widget",
+    "Browser: pick several found videos and download them together"
   ]
 }
