@@ -1,14 +1,15 @@
 {
-  "versionCode": 77,
-  "versionName": "5.6.0",
-  "size": 10696706,
-  "sha256": "54db53205b0882cb4594e7df3a769a65ed909eacb04253ec2712aebdaef641eb",
-  "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.6.0.apk",
+  "versionCode": 78,
+  "versionName": "5.6.5",
+  "size": 10761316,
+  "sha256": "f6cda00dd1a85bf444bf63f399508091fa22a7bf3959c6f3700f82ec3014d578",
+  "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.6.5.apk",
   "notes": [
-    "Downloads: When to download (Wi-Fi only, night queue, pause on low battery)",
-    "Library: Private folder with fingerprint or PIN",
-    "Library: watched bar, and \"Continue at\" for videos you stopped",
-    "Quick Settings tile and a home-screen widget",
-    "Browser: pick several found videos and download them together"
+    "Quick tile and widget: copy several links and they all go to Bulk",
+    "Private: set your PIN first, then videos move in",
+    "Private: the PIN shows as dots, with an eye button to show it",
+    "Widget: shows in the widget list, and Menu > Home-screen widget adds it",
+    "Menu: the Downloads row has a download icon again",
+    "Safety: WHALE never opens app files you downloaded, and updates come only from WHALE's own folder"
   ]
 }
