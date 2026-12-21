@@ -1,15 +1,15 @@
 {
-  "versionCode": 78,
-  "versionName": "5.6.5",
-  "size": 10761316,
-  "sha256": "f6cda00dd1a85bf444bf63f399508091fa22a7bf3959c6f3700f82ec3014d578",
-  "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-5.6.5.apk",
+  "versionCode": 79,
+  "versionName": "6.0.0",
+  "size": 10832330,
+  "sha256": "5e7e6f6bf06cefe38f591740c9b28bb8428e1151142339a8155540299733575e",
+  "apk": "https://raw.githubusercontent.com/Tod-911/whale-updates/main/WHALE-6.0.0.apk",
   "notes": [
-    "Quick tile and widget: copy several links and they all go to Bulk",
-    "Private: set your PIN first, then videos move in",
-    "Private: the PIN shows as dots, with an eye button to show it",
-    "Widget: shows in the widget list, and Menu > Home-screen widget adds it",
-    "Menu: the Downloads row has a download icon again",
-    "Safety: WHALE never opens app files you downloaded, and updates come only from WHALE's own folder"
+    "New Search tab: search all your sources at once, duplicates hidden",
+    "Sources page: turn sites on or off, set the order, add your own",
+    "Lists from hqporner.com and xhamster.com",
+    "Any site: WHALE spots a list, or asks one video or list",
+    "Quick tile and widget paste the link, you tap Download",
+    "Update pop-up when a new version is ready"
   ]
 }
